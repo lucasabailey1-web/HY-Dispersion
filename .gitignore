@@ -1,0 +1,8 @@
+# Source data is licensed (ICE BofA via FRED; iShares holdings). Never commit it.
+data/
+holdings/
+# Derived outputs are rebuilt by refresh.py; the rebased series can be inverted back to raw data.
+derived/
+__pycache__/
+*.pyc
+.DS_Store
