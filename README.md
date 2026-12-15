@@ -1,6 +1,6 @@
 # HY-Dispersion
 
-> I chose the question, set the rules before any data came in, decided what the numbers could and couldn't support, and changed direction when the data proved my first idea wrong. Claude was my research assistant: it pulled the data, wrote the scripts and ran the checks I asked for.
+I chose the question, set the rules before any data came in, decided what the numbers could and couldn't support, and changed direction when the data proved my first idea wrong. Claude was my research assistant: it pulled the data, wrote the scripts and ran the checks I asked for.
 
 This is a study of rating-tier decompression in US high yield, using published data only. The company-level credit work is still ahead of me.
 
