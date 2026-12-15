@@ -1,6 +1,8 @@
 # HY-Dispersion
 
-My research into rating-tier decompression in US high yield, using Claude as a research assistant. Published data only. The company-level credit work is still ahead of me.
+> **I did this research with Claude; Claude didn't do it for me.** I chose the question, set the rules before any data came in, decided what the numbers could and couldn't support, and changed direction when the data proved my first idea wrong. Claude was my research assistant: it pulled the data, wrote the scripts and ran the checks I asked for. The section "How I worked with Claude" lists the calls I made.
+
+This is a study of rating-tier decompression in US high yield, using published data only. The company-level credit work is still ahead of me.
 
 ## Why I started
 
