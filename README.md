@@ -1,18 +1,16 @@
 # HY-Dispersion
 
-> **I did this research with Claude; Claude didn't do it for me.** I chose the question, set the rules before any data came in, decided what the numbers could and couldn't support, and changed direction when the data proved my first idea wrong. Claude was my research assistant: it pulled the data, wrote the scripts and ran the checks I asked for. The section "How I worked with Claude" lists the calls I made.
+> I chose the question, set the rules before any data came in, decided what the numbers could and couldn't support, and changed direction when the data proved my first idea wrong. Claude was my research assistant: it pulled the data, wrote the scripts and ran the checks I asked for.
 
 This is a study of rating-tier decompression in US high yield, using published data only. The company-level credit work is still ahead of me.
 
 ## Why I started
 
-I had a call with a high yield credit sales desk that got cut short when they had to go work a trade. I came off it with terms I didn't know, and with a question I couldn't shake: what could I actually do with what I'd just heard? The market gets summed up with one number, the high yield index spread. I wanted to know what that number hides.
-
-## How I worked with Claude
+The market gets summed up with one number, the high yield index spread. I wanted to know what that number hides.
 
 Claude pulled the data, wrote the scripts and ran the checks. I set the question, the rules and the calls on what could be claimed, and I changed course when the data pushed back.
 
-- **Rules first.** Before any data came in, I set the rules: published values and simple arithmetic only, no estimating index weights, no forecasts, no causal claims, and if the data contradicted my starting idea, show me.
+- **Rules first.** Before any data came in, I set that: published values and simple arithmetic only, no estimating index weights, no forecasts, no causal claims, and if the data contradicted my starting idea, show me.
 - **My first idea was wrong.** I expected BB to sit still while CCC blew out. BB widened too. Instead of forcing the original story, I reframed the work around the gradient across ratings.
 - **Attacking the results.** I had Claude run a validation pass, which caught a wrong claim about how the CCC/BB ratio behaves, and a red-team pass. The red team raised rating migration (bonds moving between bands), which I now treat as the biggest limit on all of this.
 - **Cutting what couldn't fail.** I dropped an ETF price check once it was clear that rising Treasury yields would push ETF prices down whether or not spreads widened, so it couldn't confirm anything.
